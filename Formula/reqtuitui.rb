@@ -1,32 +1,25 @@
 class Reqtuitui < Formula
   desc "A terminal UI for making HTTP requests"
   homepage "https://github.com/planktonsoft/reqtuitui"
-  version "0.5.0"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.5.0/reqtuitui-aarch64-apple-darwin.tar.xz"
-      sha256 "02ecdd2477fcb280e067ee63822eb2d67d5164734c91c869a17440daa603663a"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.5.0/reqtuitui-x86_64-apple-darwin.tar.xz"
-      sha256 "0a7275059cfbe5801df86c0b7d7c87365aaa4439806fa8177c46e18e6f6a2f9f"
-    end
+  version "0.6.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.6.0/reqtuitui-aarch64-apple-darwin.tar.xz"
+    sha256 "6b5351e2f132703473c1bf5cbac9b01cc3db7013c2a6724b82a44abfafda8561"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.5.0/reqtuitui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "34272e3886b1edd3b5d3813d27b41cef29bc6ea5df6f6943a0cfca9a411d4ef0"
+      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.6.0/reqtuitui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "03dcfa7d7c9134d26fc4f59f339e6906afffa65136bd7391f013140f9b1a1297"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.5.0/reqtuitui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1cae5545f9e81e88ace7f54c7c1e1ed6fa75f36edf187c07b76cf9c68685a593"
+      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.6.0/reqtuitui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2bed7a9bf7ab38ec33fd9f72f42c1027713c8c5ebe320307821e66abeb3c08ad"
     end
   end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -48,9 +41,6 @@ class Reqtuitui < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "reqtuitui"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "reqtuitui"
     end
     if OS.linux? && Hardware::CPU.arm?
