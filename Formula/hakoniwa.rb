@@ -1,19 +1,19 @@
 class Hakoniwa < Formula
   desc "Isometric pixel-art virtual office TUI that shows your Claude and Gemini agents at work"
   homepage "https://github.com/planktonsoft/hakoniwa"
-  version "0.7.0"
+  version "0.8.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/planktonsoft/hakoniwa/releases/download/v0.7.0/hakoniwa-aarch64-apple-darwin.tar.xz"
-    sha256 "cab7157bd1a6fd6342bb60423d8a038ca7fe937a5e1a0c7fe2735205d2a563f9"
+    url "https://github.com/planktonsoft/hakoniwa/releases/download/v0.8.0/hakoniwa-aarch64-apple-darwin.tar.xz"
+    sha256 "a4ffa380d41632b2285e2448a930f061432d6044882f989907c4fde81aef7a15"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/planktonsoft/hakoniwa/releases/download/v0.7.0/hakoniwa-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "227b070e0aee60c41cf646a505e9af8baebd69c81a2d77610e9e3d8eb028b9ce"
+      url "https://github.com/planktonsoft/hakoniwa/releases/download/v0.8.0/hakoniwa-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2684e145a5fc0a16f9ee33570ca7644c48d23931d110e9e4760ad60a276ba90b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planktonsoft/hakoniwa/releases/download/v0.7.0/hakoniwa-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0a114c498bde921e533e485ac74645044795c17c646fc82a996fb584241d3318"
+      url "https://github.com/planktonsoft/hakoniwa/releases/download/v0.8.0/hakoniwa-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "abadba0a017056055d4cd3b43b766bae39c0d375897fcc83234951ef11202944"
     end
   end
   license "MIT"
