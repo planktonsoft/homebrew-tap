@@ -1,19 +1,19 @@
 class Reqtuitui < Formula
   desc "A terminal UI for making HTTP requests"
   homepage "https://github.com/planktonsoft/reqtuitui"
-  version "0.10.0"
+  version "0.11.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.10.0/reqtuitui-aarch64-apple-darwin.tar.xz"
-    sha256 "ce6171c1576b4fb3e893699dce38d86f40277dd47dedfc25f34b1ec1df8426d8"
+    url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.11.0/reqtuitui-aarch64-apple-darwin.tar.xz"
+    sha256 "7456b0b7e9e540439423a44f0bf4063815bd88f820fa157687cbe56a2e8096d2"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.10.0/reqtuitui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6c1dbe2dade75868ac6c1c534cd24fa13ef3c8d6e0d30507cb2fb5df639df75b"
+      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.11.0/reqtuitui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ba7769aaad75d2222c245e6a438c89f46935dc942fb8d06803486f0fb3fc7e74"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.10.0/reqtuitui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "05c31fad3f83adcd23dcce97c7674105a643737f2fc011e9843532c17496c4ae"
+      url "https://github.com/planktonsoft/reqtuitui/releases/download/v0.11.0/reqtuitui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "dc46f4459089fdc3ca28b2ec64c8899c0a8cbb063002dc678a850787cce49b11"
     end
   end
 
